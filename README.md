@@ -132,6 +132,15 @@ The classification pipeline contains **10 pharmaceutical product classes**:
 
 ## Results
 
+### Validation results (verified from the notebook)
+
+These are **validation metrics** from the recorded notebook runs, not test-set results. The dataset is a clean Kaggle set, so performance on real-world photos may be lower.
+
+| Model | Setup | Validation result |
+|---|---|---|
+| YOLO (yolo26s) | 50 epochs, 10 classes | mAP50 0.9949, mAP50-95 0.9413, precision 0.9952, recall 0.9918 |
+| ResNet152 | Frozen backbone, layer4 + final layer trained; split 6800 / 1700 / 1500 images | Best validation accuracy about 96.76% |
+
 The recorded ResNet152 training run achieved:
 
 **Best Validation Accuracy: 96.76%**
